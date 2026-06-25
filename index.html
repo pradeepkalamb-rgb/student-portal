@@ -1,0 +1,144 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+        }
+
+        header{
+            background:#1e3a8a;
+            color:white;
+            padding:15px 50px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo{
+            font-size:24px;
+            font-weight:bold;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:20px;
+            font-weight:500;
+        }
+
+        .hero{
+            text-align:center;
+            padding:80px 20px;
+            background:linear-gradient(to right,#2563eb,#3b82f6);
+            color:white;
+        }
+
+        .hero h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero p{
+            font-size:18px;
+            margin-bottom:25px;
+        }
+
+        .btn{
+            display:inline-block;
+            background:white;
+            color:#2563eb;
+            padding:12px 25px;
+            border-radius:5px;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        .features{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+            padding:50px;
+        }
+
+        .card{
+            background:white;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 2px 8px rgba(0,0,0,0.1);
+            text-align:center;
+        }
+
+        .card h3{
+            color:#1e3a8a;
+            margin-bottom:10px;
+        }
+
+        footer{
+            background:#1e3a8a;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Student Portal</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Courses</a>
+        <a href="#">Results</a>
+        <a href="#">Profile</a>
+        <a href="#">Login</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Welcome to Student Portal</h1>
+    <p>Access courses, assignments, attendance, and results in one place.</p>
+    <a href="#" class="btn">Get Started</a>
+</section>
+
+<section class="features">
+    <div class="card">
+        <h3>Course Management</h3>
+        <p>View enrolled courses and study materials easily.</p>
+    </div>
+
+    <div class="card">
+        <h3>Attendance</h3>
+        <p>Track attendance records and performance reports.</p>
+    </div>
+
+    <div class="card">
+        <h3>Assignments</h3>
+        <p>Submit assignments and monitor deadlines.</p>
+    </div>
+
+    <div class="card">
+        <h3>Results</h3>
+        <p>Check examination results and academic progress.</p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Student Portal. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+```
